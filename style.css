@@ -1,0 +1,593 @@
+body {
+    
+}
+.container-fluid a {
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.nav-1 a:hover {
+  color: #dc3545;
+}
+
+.title {
+  margin-top: 10px;
+  font-size: 30px;
+}
+.table-card {
+}
+.image {
+  height: 400px;
+  margin-bottom: 40px;
+  transition: transform 0.3s ease-in-out;
+  
+}
+.image:hover {
+  transform: scale(1.05);
+  
+
+}
+.card:hover .image {
+  transform: scale(1.05);
+}
+.button {
+  background-color: #dc3545;
+}
+.time-bar {
+}
+.icon {
+  background-color: blueviolet;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 100px;
+}
+.section-1 {
+  background-color: rgb(243, 241, 238);
+  height: 120vh;
+  width: 100%;
+
+}
+
+.logo {
+  font-size: 30px;
+}
+.image:hover {
+    transform: translateY(20);
+
+  
+}
+
+.loc {
+  width: 30px;
+}
+.place {
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.row-2 {
+  display: flex;
+  align-items: center;
+}
+.nav-button {
+ margin-right: 10px;
+}
+.navbar-1 li a {
+  font-size: 16px;
+}
+.book {
+  margin-right: 115px;
+}
+.image-div {
+  margin-top: 70px;
+  margin-left: 89px;
+}
+.content {
+margin-top: 80px;
+}
+
+.image-menu {
+   
+    
+    height: 250px;
+   
+    margin-right: 100px;
+    width: 460px;
+   
+}
+.gallery-title {
+    margin-top: 180px;
+    margin-left: 10px;
+
+}
+.image-menu:hover{
+    cursor: pointer;
+
+
+}
+ .chf {
+        position: relative;
+        width: fit-content;
+        height: auto;
+        display: inline-block;
+          transition: transform 0.3s ease-in-out;
+
+
+        /* img{
+      width: 100%;
+      height: 100%;
+    } */
+    }
+    .chf:hover {
+      transform: scale(1.05);
+    }
+
+    .chef{
+        margin-left: 0;
+        
+        width: 100%;
+
+    }
+
+    .chf-ct {
+        position: absolute;
+        background-color: brown;
+        width: 260px;
+        height: 100px;
+         top: 10px;       /* adjust for desired distance from top */
+    right: 10px; 
+       
+        
+        border-radius: 20px;
+    
+    }
+
+    .ck-box {
+        padding: 20px;
+        background-color: rgb(236, 214, 214);
+        box-shadow: -7px 1px 3px 0px;
+        border-radius: 20px;
+    }
+
+  @media (max-width: 785px) {
+    .chf {
+        width: fit-content;
+        /* margin-left: 0; */
+    }
+    .chef{
+        margin-left: 0;
+        height: 100%;
+        width: 100%;
+    }
+    .chf-ct {
+
+    position: absolute;
+    background-color: brown;
+    width: 201px;
+    height: 87px;
+    margin: auto;
+    top: 6px;
+    border-radius: 20px;
+    margin-left: 134px;
+
+    }
+}
+.quote {
+  width: 100%;
+  margin-right: 30px;
+}
+.row-1 {
+  
+  margin-top: 100px;
+ 
+}
+.menu-1 {
+  margin-top: 150px;
+}
+.line {
+  
+}
+hr.one {
+  background-color: #dc3545;
+  color: red;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  height: 2px;
+  margin-left: 600px;
+}
+.button2:hover {
+  
+  background-color: #dc3545;
+  color: white;
+
+}
+  .button2.active{
+  background-color: #dc3545;
+  color: white;
+
+}
+.menu-item {
+  height: 250px;
+  width: 100%;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  }
+  .menu-cards {
+    width: 600px;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.1);
+    height: 420px;
+   
+   
+    
+  }
+  
+  .price {
+    margin-bottom: 30px;
+  }
+  .profile-pic {
+width: 80px; 
+height: 80px;   margin-left: 26px;
+    margin-top: 40px;
+    border-radius: 20px;
+}
+
+  
+
+.person-card{display: flex;
+  flex-direction: row;
+
+}
+.profile
+ {
+  
+ }
+ .PAD {
+  padding: 5px;
+ }
+
+  
+   
+    
+   
+    
+    
+    
+  
+  .download {
+    width: 400px;
+    padding: 10px 10px 10px 10px;
+    margin-bottom: 30px;
+    
+  }
+  .dp {
+    margin-left: 30px;
+    height: 80px;
+    width: 80px;
+    margin-top: 30px;
+    border-radius: 20px;
+  }
+  .part-one{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  .dp-card {
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.1); 
+    border-radius: 20px;
+    width: 650px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+  }
+  .third-section {
+    background-color: antiquewhite;
+    padding-top: 50px;
+    height: 100vh;
+  }
+  .test{
+    margin-top: 100px;
+    
+  }
+  .prize {
+    border: 5px;
+    border-style: solid;
+    border-color: #dc3545;
+  }
+  .prize-name {
+    font-weight: 500;
+    font-size: 16px;
+  }
+  .chef-image {
+    height: 550px;
+    margin-left: 246px;
+  
+  }
+  .main-chef {
+    width: 800px;
+    
+    
+  }
+  .chef-button {
+    
+  }
+  .about-chef {
+    
+  }
+  .chefs-1 {
+    margin-top: 150px;
+  }
+  .textbox {
+        width: 75%;
+        height: 40px;
+        border: 2px solid lightgray;
+        border-radius: 10px;
+
+      }
+      .labels {
+        font-weight: 600;
+      }
+      .box-shadow {
+
+        box-shadow: 5px 5px 5px 5px rgba(0, 0,0, 0.2);
+        padding: 10px;
+      }
+
+
+.iconbox {
+  background-color: bisque;
+  width: 60px;padding: 8px 8px 8px 8px;
+  border-radius: 10px;
+  height: 60px;
+}
+.row1 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  }
+.map {
+  margin-top: 100px;
+}
+.map-1 {
+  width: 600px;
+  height: 600px;
+}
+.card-4 {
+  display: flex;
+  flex-direction: row;
+  padding: 5px 5px 5px 5px;
+  width: 360px;
+}
+.colm {
+  display: flex;
+  flex-direction: column;
+}
+.train {
+  display: flex;
+  align-items: center;
+}
+.icon-box {
+   background-color: bisque;
+  width: 60px;padding: 8px 8px 8px 8px;
+  border-radius: 10px;
+  height: 60px;
+  margin-left: 256px;
+}
+
+
+  }
+  .day
+    
+
+
+  
+  
+  .final-button {
+    width: 100%;
+    height: 50px;
+  }
+  .ad {
+    display: flex;
+    flex-direction: row;
+  }
+  .tex-colm {
+    margin-top: 150px;
+  }
+  .head {
+    margin-top: 100px;
+  }
+  .background {
+    width: 100px;
+    margin-top: 50px;
+    height: 80px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+  }
+  .bg {
+    display: flex;
+    justify-content: center;
+  }
+  .main-card  {
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 400px;
+    margin-left: 30px;
+    padding-bottom: 30px;
+  }
+  .guest {
+    background-color: rgb(245, 221, 221);
+    border: none;
+    color: red;
+  }
+  .side-image {
+    width: 350px;
+   
+    border-radius: 30px;
+  }
+  
+  .eventplan{
+    margin-top: 100px;
+  }
+  .package-title {
+    margin-top: 162px;
+    color: white;
+  }
+  .middle-image {
+    width: 690px;
+    border-radius: 20px;
+  }
+  .package-title-2 {
+       margin-top: 385px;
+  }
+  .box {
+    padding: 10px 20px 10px 20px;
+    width: 75%;
+    border-radius: 10px;
+    margin-top: 20px;
+     border: 2px;
+    border-style: solid;
+     border-color: rgb(175, 173, 173);
+  }
+  .area {
+     padding: 10px 20px 10px 20px;
+    width: 75%;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 94px;
+   
+    border: 2px;
+    border-style: solid;
+     border-color: rgb(175, 173, 173);
+   
+
+  }
+  .send-button {
+    width:100% ;
+    margin-left: 50px;
+  }
+  .middle-image2 {
+    height: 250px;
+     transition: transform 0.3s ease-in-out;
+   
+  }
+  .middle-image2:hover {
+    transform: scale(1.05);
+  }
+  
+  .last-image {
+
+  }
+  .button-last {
+    border-style: solid;
+    border-width:  2px;
+    border-color: rgb(202, 198, 198);
+    
+  }
+  .button-last:hover {
+    background-color: #dc3545;
+    color: white;
+  }
+  .footer {
+    margin-top: 150px;
+  }
+  .email-1 {
+    display: flex;
+  }
+  .btn-4 {
+   
+  }
+  ul {
+    list-style-type: none;
+  }
+ a{
+  text-decoration: none;
+  color: rgb(27, 2, 2);
+ }
+ a:hover {
+  color: #dc3545;
+ }
+.enquiry {
+  box-shadow: 5px 5px 5px 5px rgba(0,0, 0, 0.1);
+
+ 
+}
+.home-time {
+  width: 200px;
+}
+.cardimg {
+    width: 100%;
+    height: 200px;   /* Fixed rectangle height */
+    object-fit: cover; /* Crop without distortion */
+    display: block;
+    height: 250px;
+  }
+  .main-card {
+   
+  }
+  .side-image-1 {
+        width: 100%;
+        position: relative;
+      }
+      .middle-image {
+        
+      }
+      .gallery-item {
+         transition: transform 0.3s ease-in-out;
+       
+      }
+      .gallery-title-1 {
+        position: absolute;
+       
+        opacity: 0;
+  transition: opacity 0.6s ease;
+        
+    margin-top: -35px;
+    margin-left: 10px;}
+      .gallery-title-2 {
+        position: absolute;
+       
+        opacity: 0;
+  transition: opacity 0.6s ease;
+        
+    margin-top: -35px;
+    margin-left: 10px;}
+
+    .gallery-item:hover .gallery-title-1  {
+        
+        opacity: 1;
+
+      }
+      
+       .cardx {
+        transition: transform 0.3s ease-in-out;
+  ;
+       }
+       .cardx :hover {
+       transform: scale(1.05);
+       }
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
